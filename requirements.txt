@@ -1,0 +1,4 @@
+aiohttp>=3.9,<4
+requests>=2.31,<3
+packaging>=23
+pytest>=8
